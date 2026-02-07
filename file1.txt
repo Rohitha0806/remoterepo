@@ -2,3 +2,4 @@
 this is lab1 of devops
 how r u?
 im good
+good to know
